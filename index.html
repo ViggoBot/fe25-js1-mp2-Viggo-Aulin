@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pig Game</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="game">
+        <h1>Pig!</h1>
+        <div id="scene_title" class="scene">
+            <div>What is your name?</div>
+            <div><input id="input_name" type="text" /></div>
+            <button id="btn_start_game">Start game</button>
+        </div>
+        <div id="scene_game" class="scene">
+            <div>
+                <h2 id="player_name">Viggo</h2>
+            </div>
+            <div>
+                <h3>Frozen score: <span id="player_score">0</span></h3>
+                <h3>Current score: <span id="current_score">0</span></h3>
+                <h3>Total rounds: <span id="total_rounds">0</span></h3>
+
+            </div>
+            <div id="currentRound">0,0,0</div>
+            <div><button id="btn_roll_dice">Roll dice</button>
+                <button id="btn_freeze">Freeze score</button>
+            </div>
+            <div><button id="btn_reset">New game</button></div>
+
+        </div>
+
+        
+    </div>
+    <script src="pig.js"></script>
+</body>
+
+</html>

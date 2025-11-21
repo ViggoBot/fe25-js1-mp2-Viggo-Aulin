@@ -1,0 +1,16 @@
+h1 {
+    text-align: center;
+}
+
+.scene {
+    border: 1px solid #ccc;
+    width: 400px;
+    min-height: 200px;
+    margin: auto;
+    display: none;
+}
+
+.dice {
+    width: 30px;
+    margin: 0 5px;
+}
