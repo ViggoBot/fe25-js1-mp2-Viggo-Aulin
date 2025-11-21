@@ -12,6 +12,15 @@ function diceRoll() {
 }
 
 // tar fram diven scene_title från HTML och visar den i ett block
+const input = document.getElementById("input_name");
+const button = document.getElementById("btn_start_game");
+
+input.addEventListener("keydown", (e) => {
+  if (e.key === "Enter") {
+    button.click();
+  }
+});
+
 document.getElementById("scene_title").style.display = 'block';
 
 /* Här är ett object som tar och visar upp alla html id som ska visas när render game startar 
